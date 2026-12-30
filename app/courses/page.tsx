@@ -18,12 +18,6 @@ export default function CoursesPage() {
       '@type': 'ListItem',
       position: i + 1,
       url: 'https://www.skillbag.in/courses/' + course.id,
-      item: {
-        '@type': 'Course',
-        name: course.name,
-        description: course.desc,
-        provider: { '@type': 'Organization', name: 'Skillbag Learning', sameAs: 'https://www.skillbag.in' },
-      },
     })),
   }
   return (

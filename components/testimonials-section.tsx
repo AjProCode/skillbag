@@ -2,7 +2,7 @@
 
 import { Play, Star, Sparkles } from "lucide-react"
 import { ScrollReveal } from "@/components/scroll-reveal"
-import { useLandingPageData } from "@/lib/landing-page-data"
+import { useLandingPageData, type TestimonialItem } from "@/lib/landing-page-data"
 
 export function TestimonialsSection() {
   const data = useLandingPageData()
@@ -60,7 +60,7 @@ export function TestimonialsSection() {
   )
 }
 
-function TestimonialCard({ item }: { item: typeof testimonials[number] }) {
+function TestimonialCard({ item }: { item: TestimonialItem }) {
   return (
     <ScrollReveal delay={80}>
       <article className="group relative flex flex-col rounded-3xl border border-black/[0.05] bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-primary/20 hover:shadow-md">

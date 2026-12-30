@@ -1,0 +1,171 @@
+[
+  {
+    "id": "public-speaking",
+    "name": "Public Speaking",
+    "cat": "Communication",
+    "desc": "Find the confidence to speak up, tell a story and share an idea.",
+    "skills": [
+      "Express ideas clearly",
+      "Practice storytelling and presentations",
+      "Build speaking confidence"
+    ],
+    "color": "#ef9b86",
+    "example": "Try a one-minute introduction, a story prompt and a feedback round."
+  },
+  {
+    "id": "creative-writing",
+    "name": "Creative Writing",
+    "cat": "Literacy",
+    "desc": "Turn imagination into stories, ideas and words worth sharing.",
+    "skills": [
+      "Explore story structure",
+      "Develop characters and ideas",
+      "Practice expressive writing"
+    ],
+    "color": "#d3c6fb",
+    "example": "Use a story starter, build a character and revise a short paragraph."
+  },
+  {
+    "id": "phonics",
+    "name": "Phonics",
+    "cat": "Literacy",
+    "desc": "Make the first steps of reading a playful discovery of sounds and letters.",
+    "skills": [
+      "Recognise letter sounds",
+      "Practice blending sounds",
+      "Develop early reading confidence"
+    ],
+    "color": "#f7df7a",
+    "example": "Match a letter to its sound, blend sounds and read a simple word."
+  },
+  {
+    "id": "chess",
+    "name": "Chess",
+    "cat": "STEM",
+    "desc": "Think ahead, spot patterns and discover the thrill of a clever move.",
+    "skills": [
+      "Understand pieces and rules",
+      "Practice tactical thinking",
+      "Explore beginner to advanced challenges"
+    ],
+    "color": "#bcd391",
+    "example": "Explore a position, consider two possible moves and explain the choice."
+  },
+  {
+    "id": "abacus",
+    "name": "Abacus",
+    "cat": "STEM",
+    "desc": "Explore numbers in a hands-on way and strengthen mental maths skills.",
+    "skills": [
+      "Practice number representation",
+      "Strengthen visualisation",
+      "Develop calculation fluency"
+    ],
+    "color": "#f4ce87",
+    "example": "Represent a number on beads and practice a short calculation."
+  },
+  {
+    "id": "robotics",
+    "name": "Robotics",
+    "cat": "STEM",
+    "desc": "Get curious about how things work, with a world of building and problem-solving.",
+    "skills": [
+      "Explore design and mechanisms",
+      "Build logical thinking",
+      "Practice solving problems creatively"
+    ],
+    "color": "#b3b5f2",
+    "example": "Explore a simple mechanism and plan a sequence of instructions."
+  },
+  {
+    "id": "rubiks-cube",
+    "name": "Rubik's Cube",
+    "cat": "STEM",
+    "desc": "Make sense of a colourful puzzle, one twist and pattern at a time.",
+    "skills": [
+      "Understand cube patterns",
+      "Explore solving sequences",
+      "Develop persistence and spatial reasoning"
+    ],
+    "color": "#f4ac83",
+    "example": "Solve a pattern and explain how turns affect the cube."
+  },
+  {
+    "id": "art-craft",
+    "name": "Art & Craft",
+    "cat": "Creative",
+    "desc": "Play with colour, imagination and making things with your own hands.",
+    "skills": [
+      "Explore drawing and colour",
+      "Practice creative techniques",
+      "Express original ideas"
+    ],
+    "color": "#c5dba7",
+    "example": "Start with a sketch or colour prompt, create and share a small project."
+  },
+  {
+    "id": "bollywood-dance",
+    "name": "Bollywood Dance",
+    "cat": "Creative",
+    "desc": "Find rhythm, learn expressive movement and enjoy dancing.",
+    "skills": [
+      "Practice movement and coordination",
+      "Explore rhythm and expression",
+      "Develop confidence through performance"
+    ],
+    "color": "#eec3e4",
+    "example": "Practice short steps, connect them to rhythm and perform a sequence."
+  },
+  {
+    "id": "handwriting",
+    "name": "English Handwriting",
+    "cat": "Literacy",
+    "desc": "Shape neat, confident handwriting through practice and guidance.",
+    "skills": [
+      "Practice letter formation",
+      "Improve legibility",
+      "Explore cursive writing"
+    ],
+    "color": "#eacc9f",
+    "example": "Explore letter shapes, spacing and a short guided practice."
+  },
+  {
+    "id": "conversational-english",
+    "name": "Conversational English",
+    "cat": "Communication",
+    "desc": "Get comfortable using English in everyday conversations.",
+    "skills": [
+      "Practice everyday speaking",
+      "Build vocabulary",
+      "Develop fluency and pronunciation"
+    ],
+    "color": "#b5d8c5",
+    "example": "Use an everyday situation for dialogue practice and supportive feedback."
+  },
+  {
+    "id": "guitar",
+    "name": "Guitar",
+    "cat": "Creative",
+    "desc": "Get started with guitar chords and rhythm through guided live lessons.",
+    "skills": [
+      "Practice beginner chords",
+      "Explore rhythm and strumming",
+      "Develop comfortable finger placement"
+    ],
+    "color": "#f4ce87",
+    "example": "Explore a simple chord shape and practice a beginner rhythm."
+  },
+  {
+    "id": "keyboard",
+    "name": "Keyboard",
+    "cat": "Creative",
+    "desc": "Explore keyboard playing with live guidance and beginner-friendly musical exercises.",
+    "skills": [
+      "Learn basic keyboard layout",
+      "Practice hand placement",
+      "Develop rhythm and coordination"
+    ],
+    "color": "#d3c6fb",
+    "example": "Discuss hand position and try a short original rhythmic exercise."
+  }
+]
